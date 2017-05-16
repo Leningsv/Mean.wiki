@@ -1,0 +1,7 @@
+Exclucion GitHub
+
+ ### .gitignore
+
+    /server/node_modules/*
+    /client/node_modules/*
+    /client/app/bower_componets/*
